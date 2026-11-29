@@ -13,6 +13,11 @@ test('Single word lowercase string, wrapping', () => {
 test('Single word lowercase string, negative wrapping', () => {
     expect(caesarCipher("abc",-3)).toBe("xyz");
     expect(caesarCipher("uikizwvq",-8)).toBe("macaroni");
+});
+
+test('Single word string, case preservation', () => {
+    expect(caesarCipher("BuTTeR",7)).toBe("IbAAlY");
+    expect(caesarCipher("UiKiZwVq", -8)).toBe("MaCaRoNi");
 })
 
 // TESTS:
@@ -20,6 +25,6 @@ test('Single word lowercase string, negative wrapping', () => {
 // x - single word lowercase string, wrapping
 // x - single word lowercase string, negative wrapping
 // single word string, case preservation
-// multiword string, punctuation and spaces
+// multiword string, punctuation, spaces, and case preservation
 
 // include in each test passing a negative x value
