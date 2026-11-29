@@ -3,11 +3,7 @@ const alphabet = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m
 function caesarCipher(str,key) {
     const splitStr = str.split("");
     let codedStr = [];
-
-    console.log("key before for loop: ",key)
-    console.log("-----")
     for (let i = 0; i < splitStr.length; i++) {
-        console.log("key at start of for loop: ",key)
         let originalIndex = alphabet.indexOf(splitStr[i])
         console.log("index of original letter: ",originalIndex)
         if ((Math.abs(key)+originalIndex) > 25) {
@@ -28,5 +24,4 @@ function caesarCipher(str,key) {
 
 
 
-caesarCipher("abcxyz",-3)
-console.log(-5%26)
+caesarCipher("xyz",3)
