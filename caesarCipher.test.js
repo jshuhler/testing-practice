@@ -5,10 +5,10 @@ test('Single word lowercase string, no wrapping', () => {
     expect(caesarCipher("macaroni",8)).toBe("uikizwvq");
 });
 
-// test('Single word lowercase string, wrapping', () => {
-//     expect(caesarCipher("zoom", 17)).toBe("qffd");
-//     expect(caesarCipher("xyz", 3)).toBe("abc");
-// });
+test('Single word lowercase string, wrapping', () => {
+    expect(caesarCipher("zoom", 17)).toBe("qffd");
+    expect(caesarCipher("xyz", 3)).toBe("abc");
+});
 
 // TESTS:
 // x - single word lowercase string, no wrapping
