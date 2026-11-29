@@ -8,12 +8,14 @@ export function caesarCipher(str,key) {
         let originalIndex = alphabet.indexOf(splitStr[i]);
         if (key + originalIndex > 25) {
             shiftKey = (key + originalIndex) % 26;
+        } else if (key + originalIndex < 0) {
+            shiftKey = key + originalIndex + 26;
         } else {
             shiftKey = key + originalIndex;
         };
         codedStr.push(alphabet[shiftKey]);
     };
-    console.log(codedStr.join(""))
+    // console.log(codedStr.join(""))
     return codedStr.join("");
 };
 

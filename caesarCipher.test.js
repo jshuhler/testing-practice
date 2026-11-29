@@ -6,14 +6,19 @@ test('Single word lowercase string, no wrapping', () => {
 });
 
 test('Single word lowercase string, wrapping', () => {
-    expect(caesarCipher("zoom", 17)).toBe("qffd");
-    expect(caesarCipher("xyz", 3)).toBe("abc");
+    expect(caesarCipher("zoom",17)).toBe("qffd");
+    expect(caesarCipher("xyz",3)).toBe("abc");
 });
+
+test('Single word lowercase string, negative wrapping', () => {
+    expect(caesarCipher("abc",-3)).toBe("xyz");
+    expect(caesarCipher("uikizwvq",-8)).toBe("macaroni");
+})
 
 // TESTS:
 // x - single word lowercase string, no wrapping
-// single word lowercase string, wrapping
-// single word lowercase string, wrapping with negative shift
+// x - single word lowercase string, wrapping
+// x - single word lowercase string, negative wrapping
 // single word string, case preservation
 // multiword string, punctuation and spaces
 
