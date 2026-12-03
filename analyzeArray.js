@@ -1,5 +1,3 @@
-const returned = {};
-
 export function analyzeArray(arr) {
     const average = arr.reduce((acc,cur) => acc + cur, 0) / arr.length;
     const min = Math.min(...arr);
