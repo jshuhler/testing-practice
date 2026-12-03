@@ -1,16 +1,16 @@
 const alphabet = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
 
-function caesarCipher(str,key) {
+export function caesarCipher(str,key) {
     const splitStr = str.split("");
     let codedStr = [];
     let shiftKey;
     let originalIndex;
     for (let i = 0; i < splitStr.length; i++) {
-        if (isUpperCase(splitStr[i]) === true) {
+        if (isUpperCase(splitStr[i]) === true && alphabet.includes(splitStr[i].toLowerCase())) {
             originalIndex = alphabet.indexOf(splitStr[i].toLowerCase())
         } else if (!alphabet.includes(splitStr[i])) {
             codedStr.push(splitStr[i]);
-            return;      
+            continue;      
         } else {
             originalIndex = alphabet.indexOf(splitStr[i]);
         };
@@ -29,7 +29,7 @@ function caesarCipher(str,key) {
             codedStr.push(alphabet[shiftKey]);
         };    
     };
-    console.log(codedStr.join(""))
+    // console.log(codedStr.join(""))
     return codedStr.join("");        
 };    
 

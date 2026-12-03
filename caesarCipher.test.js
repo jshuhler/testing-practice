@@ -22,7 +22,7 @@ test('Single word string, case preservation', () => {
 
 test('Multiword string, punctuation and case preservation', () => {
     expect(caesarCipher("Hello, World!",7)).toBe("Olssv, Dvysk!");
-    expect(caesarCipher("And Backwards?",-9)).toBe("Reu Srtbnriuk?");
+    expect(caesarCipher("And Backwards?",-9)).toBe("Reu Srtbnriuj?");
 });
 
 // TESTS:
